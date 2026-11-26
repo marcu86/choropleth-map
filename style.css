@@ -1,0 +1,40 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f4f6f8;
+}
+
+#container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#description {
+  margin-top: -10px;
+  color: #555;
+  font-size: 14px;
+}
+
+.county:hover {
+  stroke: #111;
+  stroke-width: 1.2px;
+}
+
+#tooltip {
+  position: absolute;
+  background: rgba(20, 20, 20, 0.92);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  pointer-events: none;
+  opacity: 0;
+  font-size: 13px;
+  text-align: left;
+}
